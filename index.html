@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Gift Affair | Crafted with Love, Packed with Care</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#050C1B',
+              900: '#09152B',
+              800: '#0F2142',
+              700: '#17305C',
+            },
+            gold: {
+              100: '#FBF5E6',
+              200: '#F4E3B8',
+              300: '#E8CB85',
+              400: '#D6AE52',
+              500: '#C59B3B',
+              600: '#A37B24',
+            },
+            cream: {
+              50: '#FDFBF7',
+              100: '#F7F2E8',
+              200: '#EFE6D5',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 10px 30px -10px rgba(214, 174, 82, 0.35)',
+            'card': '0 12px 32px -8px rgba(9, 21, 43, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FDFBF7;
+      color: #09152B;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F4E3B8 0%, #D6AE52 45%, #B5892E 75%, #F4E3B8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-foil-btn {
+      background: linear-gradient(135deg, #E2BE68 0%, #C59B3B 50%, #DFBA63 100%);
+      transition: all 0.3s ease;
+    }
+    .gold-foil-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px -6px rgba(197, 155, 59, 0.45);
+    }
+    .royal-pattern {
+      background-image: radial-gradient(rgba(214, 174, 82, 0.14) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #050C1B; }
+    ::-webkit-scrollbar-thumb { background: #C59B3B; border-radius: 4px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-navy-950">
+
+  <!-- Announcement Bar -->
+  <div class="bg-navy-950 text-gold-200 text-xs sm:text-sm py-2.5 px-4 text-center border-b border-gold-500/20 tracking-wide">
+    <span class="inline-flex items-center gap-2">
+      <span>✨ Crafted with love, packed with care</span>
+      <span class="hidden sm:inline text-gold-500">•</span>
+      <span class="hidden sm:inline">Custom Hampers, Jewelry, Candles & Tees</span>
+      <span class="text-gold-500">•</span>
+      <a href="#order-guide" class="underline decoration-gold-400/60 hover:text-gold-300 font-medium">DM or Email to Order</a>
+    </span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/20 text-cream-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Emblem & Wordmark -->
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-12 h-12 rounded-full bg-navy-950 border border-gold-400/60 flex items-center justify-center relative shadow-gold-glow group-hover:border-gold-300 transition">
+          <!-- Ornate SVG Crest -->
+          <svg class="w-8 h-8 text-gold-400" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="27" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 2" />
+            <path d="M24 23C24 19.5 27.5 17 32 17C36.5 17 40 19.5 40 23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <rect x="20" y="24" width="24" height="6" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+            <rect x="22" y="30" width="20" height="16" rx="1.5" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="32" y1="24" x2="32" y2="46" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-2xl sm:text-3xl font-semibold tracking-wide gold-gradient-text block leading-none">
+            The Gift Affair
+          </span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold-300/80 block mt-1">
+            @thegiftaffair366
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-cream-100/90">
+        <a href="#collections" class="hover:text-gold-300 transition">Collections</a>
+        <a href="#hamper-studio" class="hover:text-gold-300 transition">Build a Hamper</a>
+        <a href="#custom-prints" class="hover:text-gold-300 transition">Custom Prints</a>
+        <a href="#order-guide" class="hover:text-gold-300 transition">How to Order</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="https://instagram.com/thegiftaffair366" target="_blank" rel="noopener"
+           class="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3.5 py-2 rounded-full border border-gold-400/40 text-gold-200 hover:bg-gold-400/10 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <button onclick="toggleBag()" class="relative gold-foil-btn text-navy-950 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-full flex items-center gap-2 shadow-md">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span>Order Bag</span>
+          <span id="bag-count" class="bg-navy-950 text-gold-300 text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-navy-900 text-cream-50 overflow-hidden royal-pattern border-b border-gold-500/20">
+    <!-- Subtle radial vignette -->
+    <div class="absolute inset-0 bg-gradient-to-b from-navy-950/60 via-transparent to-navy-950/90 pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-gold-400/30 text-gold-300 text-xs uppercase tracking-[0.2em]">
+          <span>🎁 Boutique Gifting & Custom Keepsakes</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight">
+          Thoughtful Gifts, <br/>
+          <span class="gold-gradient-text italic font-normal">Crafted with Love,</span><br/>
+          Packed with Care.
+        </h1>
+
+        <p class="text-cream-200/80 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
+          Discover curated gift hampers, dainty floral jewelry & keychains, hand-poured scented candles, and personalized custom prints—made to turn everyday moments into cherished memories.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#collections" class="gold-foil-btn text-navy-950 font-semibold px-7 py-3.5 rounded-full text-sm sm:text-base">
+            Explore Collections
+          </a>
+          <a href="#hamper-studio" class="px-7 py-3.5 rounded-full text-sm sm:text-base font-medium border border-gold-400/50 text-gold-200 hover:bg-gold-400/10 transition">
+            Build Custom Hamper
+          </a>
+        </div>
+
+        <!-- Quick Category Pills -->
+        <div class="pt-6 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-gold-200/80 border-t border-gold-500/15">
+          <span class="flex items-center gap-1.5">✦ Curated Gift Hampers</span>
+          <span class="flex items-center gap-1.5">✦ Dainty Jewelry & Charms</span>
+          <span class="flex items-center gap-1.5">✦ Custom Printed Tees & Mugs</span>
+        </div>
+      </div>
+
+      <!-- Right Ornamental Emblem & Featured Showcase -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-md">
+          <!-- Decorative Outer Frame -->
+          <div class="rounded-3xl bg-gradient-to-b from-navy-800 to-navy-950 p-7 sm:p-9 border border-gold-400/40 shadow-gold-glow text-center relative overflow-hidden">
+            <!-- Corner filigree accents -->
+            <div class="w-16 h-16 border-t-2 border-l-2 border-gold-400/50 rounded-tl-2xl absolute top-3 left-3"></div>
+            <div class="w-16 h-16 border-t-2 border-r-2 border-gold-400/50 rounded-tr-2xl absolute top-3 right-3"></div>
+            <div class="w-16 h-16 border-b-2 border-l-2 border-gold-400/50 rounded-bl-2xl absolute bottom-3 left-3"></div>
+            <div class="w-16 h-16 border-b-2 border-r-2 border-gold-400/50 rounded-br-2xl absolute bottom-3 right-3"></div>
+
+            <!-- Brand Crest -->
+            <div class="w-24 h-24 mx-auto mb-5 rounded-full bg-navy-950 border-2 border-gold-400/70 flex items-center justify-center shadow-lg">
+              <svg class="w-12 h-12 text-gold-400" viewBox="0 0 64 64" fill="none">
+                <path d="M32 10L35 17L42 18L36.5 23L38 30L32 26.5L26 30L27.5 23L22 18L29 17L32 10Z" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="18" y="32" width="28" height="6" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                <rect x="21" y="38" width="22" height="16" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                <line x1="32" y1="32" x2="32" y2="54" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </div>
+
+            <p class="text-xs uppercase tracking-[0.28em] text-gold-300 mb-1">The Boutique Atelier</p>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold gold-gradient-text mb-3">
+              The Gift Affair
+            </h2>
+            <p class="text-sm text-cream-200/75 italic font-serif text-lg mb-6">
+              “Gifts | Tees | Candles | More”
+            </p>
+
+            <!-- Mini Highlight Circles (Inspired by IG Highlights) -->
+            <div class="grid grid-cols-3 gap-3 pt-4 border-t border-gold-500/20">
+              <a href="#collections" onclick="filterCategory('jewelry')" class="group flex flex-col items-center gap-1.5">
+                <div class="w-14 h-14 rounded-full p-0.5 border border-gold-400/60 group-hover:scale-105 transition">
+                  <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=200&q=80" alt="Jewelry" class="w-full h-full object-cover rounded-full" />
+                </div>
+                <span class="text-[11px] tracking-wider uppercase text-gold-200">Jewelry</span>
+              </a>
+              <a href="#hamper-studio" class="group flex flex-col items-center gap-1.5">
+                <div class="w-14 h-14 rounded-full p-0.5 border border-gold-400/60 group-hover:scale-105 transition">
+                  <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=200&q=80" alt="Hamper" class="w-full h-full object-cover rounded-full" />
+                </div>
+                <span class="text-[11px] tracking-wider uppercase text-gold-200">Hamper</span>
+              </a>
+              <a href="#custom-prints" class="group flex flex-col items-center gap-1.5">
+                <div class="w-14 h-14 rounded-full p-0.5 border border-gold-400/60 group-hover:scale-105 transition">
+                  <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=200&q=80" alt="Custom Prints" class="w-full h-full object-cover rounded-full" />
+                </div>
+                <span class="text-[11px] tracking-wider uppercase text-gold-200">Custom</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Collections Catalog -->
+  <section id="collections" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs uppercase tracking-[0.25em] text-gold-600 font-semibold">Handpicked & Handmade</span>
+      <h2 class="text-4xl sm:text-5xl font-semibold text-navy-900 mt-2">Our Signature Collections</h2>
+      <p class="text-navy-800/75 mt-3 text-sm sm:text-base">
+        Every piece is thoughtfully curated and wrapped in our signature packaging. Add your favorites to your inquiry bag to order via Instagram DM or Email.
+      </p>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div id="filter-tabs" class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-12">
+      <button onclick="filterCategory('all')" data-cat="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-navy-900 text-gold-200 shadow-sm transition">
+        All Treasures
+      </button>
+      <button onclick="filterCategory('jewelry')" data-cat="jewelry" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-cream-100 text-navy-900 hover:bg-cream-200 border border-navy-900/10 transition">
+        Jewelry & Charms
+      </button>
+      <button onclick="filterCategory('hampers')" data-cat="hampers" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-cream-100 text-navy-900 hover:bg-cream-200 border border-navy-900/10 transition">
+        Curated Hampers
+      </button>
+      <button onclick="filterCategory('candles')" data-cat="candles" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-cream-100 text-navy-900 hover:bg-cream-200 border border-navy-900/10 transition">
+        Scented Candles
+      </button>
+      <button onclick="filterCategory('tees')" data-cat="tees" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-cream-100 text-navy-900 hover:bg-cream-200 border border-navy-900/10 transition">
+        Tees & Custom Prints
+      </button>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </section>
+
+  <!-- Interactive Custom Hamper Builder -->
+  <section id="hamper-studio" class="py-20 bg-navy-900 text-cream-50 royal-pattern border-y border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-300 font-semibold">Bespoke Gifting Studio</span>
+        <h2 class="text-4xl sm:text-5xl font-semibold gold-gradient-text mt-2">Build Your Custom Hamper</h2>
+        <p class="text-cream-200/80 mt-3 text-sm sm:text-base">
+          Create a one-of-a-kind gift box tailored to their vibe. Pick your packaging, select up to 5 goodies, and add a personal note.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Builder Controls -->
+        <div class="lg:col-span-8 space-y-8 bg-navy-950/80 border border-gold-400/25 rounded-3xl p-6 sm:p-8">
+          <!-- Step 1: Packaging -->
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-7 h-7 rounded-full bg-gold-400 text-navy-950 font-bold text-xs flex items-center justify-center">1</span>
+              <h3 class="text-2xl font-semibold text-gold-200">Choose Your Gift Box</h3>
+            </div>
+            <div class="grid sm:grid-cols-3 gap-3.5" id="box-options">
+              <label class="cursor-pointer">
+                <input type="radio" name="hamperBox" value="Royal Midnight Keepsake Box" data-price="199" checked onchange="updateHamper()" class="peer sr-only" />
+                <div class="p-4 rounded-2xl border border-gold-400/25 bg-navy-900/70 peer-checked:border-gold-400 peer-checked:bg-navy-800 transition">
+                  <div class="font-semibold text-cream-50 text-sm">Royal Midnight Box</div>
+                  <div class="text-xs text-cream-200/70 mt-1">Magnetic rigid box + gold ribbon</div>
+                  <div class="text-gold-300 font-semibold text-sm mt-2">₹199</div>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="hamperBox" value="Woven Pastel Basket" data-price="249" onchange="updateHamper()" class="peer sr-only" />
+                <div class="p-4 rounded-2xl border border-gold-400/25 bg-navy-900/70 peer-checked:border-gold-400 peer-checked:bg-navy-800 transition">
+                  <div class="font-semibold text-cream-50 text-sm">Woven Pastel Basket</div>
+                  <div class="text-xs text-cream-200/70 mt-1">Reusable tray + tulle wrap</div>
+                  <div class="text-gold-300 font-semibold text-sm mt-2">₹249</div>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="hamperBox" value="Eco Kraft & Dried Floral Box" data-price="149" onchange="updateHamper()" class="peer sr-only" />
+                <div class="p-4 rounded-2xl border border-gold-400/25 bg-navy-900/70 peer-checked:border-gold-400 peer-checked:bg-navy-800 transition">
+                  <div class="font-semibold text-cream-50 text-sm">Kraft & Floral Box</div>
+                  <div class="text-xs text-cream-200/70 mt-1">Rustic twine + baby's breath</div>
+                  <div class="text-gold-300 font-semibold text-sm mt-2">₹149</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 2: Select Goodies -->
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-3">
+                <span class="w-7 h-7 rounded-full bg-gold-400 text-navy-950 font-bold text-xs flex items-center justify-center">2</span>
+                <h3 class="text-2xl font-semibold text-gold-200">Pick Goodies (Up to 5)</h3>
+              </div>
+              <span id="goodie-counter" class="text-xs text-gold-300 font-medium">2 / 5 selected</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3" id="hamper-goodies-list">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+
+          <!-- Step 3: Handwritten Note -->
+          <div>
+            <div class="flex items-center gap-3 mb-3">
+              <span class="w-7 h-7 rounded-full bg-gold-400 text-navy-950 font-bold text-xs flex items-center justify-center">3</span>
+              <h3 class="text-2xl font-semibold text-gold-200">Complimentary Handwritten Note</h3>
+            </div>
+            <textarea id="hamper-note" rows="2" oninput="updateHamper()" placeholder="Write your message for the gold-embossed gift card..."
+              class="w-full rounded-2xl bg-navy-900 border border-gold-400/30 px-4 py-3 text-sm text-cream-50 placeholder-cream-200/40 focus:outline-none focus:border-gold-400"></textarea>
+          </div>
+        </div>
+
+        <!-- Live Hamper Summary Card -->
+        <div class="lg:col-span-4 bg-cream-50 text-navy-900 rounded-3xl p-6 sm:p-8 shadow-gold-glow border border-gold-400/50 sticky top-24">
+          <div class="flex items-center justify-between border-b border-navy-900/10 pb-4 mb-5">
+            <div>
+              <span class="text-[11px] uppercase tracking-widest text-gold-600 font-bold">Live Preview</span>
+              <h3 class="text-2xl font-bold text-navy-900">Your Custom Hamper</h3>
+            </div>
+            <span class="text-2xl">🎁</span>
+          </div>
+
+          <div class="space-y-3 text-sm mb-6">
+            <div class="flex justify-between font-medium text-navy-900">
+              <span id="summary-box-name">Royal Midnight Keepsake Box</span>
+              <span id="summary-box-price">₹199</span>
+            </div>
+            <div class="border-t border-dashed border-navy-900/15 pt-3">
+              <p class="text-xs uppercase tracking-wider text-navy-700/70 mb-2">Selected Items:</p>
+              <ul id="summary-items-list" class="space-y-2 text-navy-800">
+                <!-- Dynamic -->
+              </ul>
+            </div>
+            <div id="summary-note-preview" class="hidden bg-cream-100 p-3 rounded-xl border border-gold-500/20 text-xs italic text-navy-800">
+            </div>
+          </div>
+
+          <div class="border-t border-navy-900/15 pt-4 mb-6 flex items-baseline justify-between">
+            <span class="text-sm font-medium text-navy-700">Estimated Total</span>
+            <span id="summary-total" class="text-3xl font-display font-bold text-navy-900">₹547</span>
+          </div>
+
+          <button onclick="addCustomHamperToBag()" class="w-full gold-foil-btn text-navy-950 font-bold py-3.5 rounded-full text-sm shadow-md">
+            Add Custom Hamper to Bag
+          </button>
+          <p class="text-[11px] text-center text-navy-700/70 mt-3">
+            Need custom colors or bulk corporate hampers? Mention it when you DM!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Print Studio Banner (Inspired by DM Highlight) -->
+  <section id="custom-prints" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="rounded-3xl bg-gradient-to-r from-cream-100 via-cream-50 to-cream-100 border border-gold-500/30 p-8 sm:p-12 shadow-card grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="inline-block text-xs uppercase tracking-[0.22em] text-gold-600 font-bold">Custom Print Services</span>
+        <h2 class="text-3xl sm:text-5xl font-semibold text-navy-900">Personalized Tees, Mugs & Keepsakes</h2>
+        <p class="text-navy-800/80 text-sm sm:text-base leading-relaxed">
+          Have a design, inside joke, couple portrait, or brand logo in mind? We print custom graphic tees, magic mugs, polaroid frames, and tote bags with vibrant, lasting finishes.
+        </p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-xs font-semibold text-navy-900">
+          <div class="bg-white p-3 rounded-xl border border-navy-900/10 text-center">👕 Custom Tees</div>
+          <div class="bg-white p-3 rounded-xl border border-navy-900/10 text-center">☕ Photo Mugs</div>
+          <div class="bg-white p-3 rounded-xl border border-navy-900/10 text-center">🖼️ Polaroid Sets</div>
+          <div class="bg-white p-3 rounded-xl border border-navy-900/10 text-center">👜 Tote Bags</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 bg-navy-900 text-cream-50 p-6 sm:p-8 rounded-2xl border border-gold-400/40 space-y-4">
+        <h3 class="text-2xl font-semibold text-gold-300">Request a Custom Print</h3>
+        <p class="text-xs text-cream-200/80">Tell us what you'd like printed and add it straight to your order inquiry.</p>
+        <select id="custom-print-type" class="w-full rounded-xl bg-navy-950 border border-gold-400/30 px-3.5 py-2.5 text-sm text-cream-50 focus:outline-none focus:border-gold-400">
+          <option value="Custom Graphic Oversized Tee (₹499)">Custom Graphic Oversized Tee — ₹499</option>
+          <option value="Personalized Ceramic Mug (₹249)">Personalized Ceramic Mug — ₹249</option>
+          <option value="Mini Polaroid Memory Set of 12 (₹199)">Mini Polaroid Memory Set (12 pcs) — ₹199</option>
+          <option value="Custom Printed Canvas Tote (₹299)">Custom Printed Canvas Tote — ₹299</option>
+        </select>
+        <input id="custom-print-idea" type="text" placeholder="E.g., Initials 'A & R' in gold font or custom quote..."
+               class="w-full rounded-xl bg-navy-950 border border-gold-400/30 px-3.5 py-2.5 text-sm text-cream-50 placeholder-cream-200/40 focus:outline-none focus:border-gold-400" />
+        <button onclick="addCustomPrintToBag()" class="w-full gold-foil-btn text-navy-950 font-bold py-3 rounded-full text-sm">
+          Add Custom Print to Bag
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Order & Contact Section -->
+  <section id="order-guide" class="py-16 bg-cream-100 border-t border-navy-900/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] text-gold-600 font-semibold">Seamless Ordering</span>
+        <h2 class="text-3xl sm:text-4xl font-semibold text-navy-900 mt-1">How to Place Your Order</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-2xl border border-navy-900/10 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-full bg-navy-900 text-gold-300 font-display text-2xl font-bold flex items-center justify-center mb-4">1</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Curate Your Bag</h3>
+          <p class="text-sm text-navy-800/75">Browse our jewelry, candles, tees, or build a bespoke hamper and add items to your Order Bag.</p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl border border-navy-900/10 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-full bg-navy-900 text-gold-300 font-display text-2xl font-bold flex items-center justify-center mb-4">2</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Send via DM or Email</h3>
+          <p class="text-sm text-navy-800/75">Click one button in your bag to copy your order list and message <strong>@thegiftaffair366</strong> or email us directly.</p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl border border-navy-900/10 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto rounded-full bg-navy-900 text-gold-300 font-display text-2xl font-bold flex items-center justify-center mb-4">3</div>
+          <h3 class="text-xl font-bold text-navy-900 mb-2">Crafted & Delivered</h3>
+          <p class="text-sm text-navy-800/75">We confirm customization details, pack your order with care, and ship it straight to your doorstep.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-cream-200 border-t border-gold-500/20 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-gold-500/15">
+        <div>
+          <span class="font-display text-3xl font-semibold gold-gradient-text">The Gift Affair</span>
+          <p class="text-sm text-cream-200/70 mt-3 max-w-xs leading-relaxed">
+            Shopping & retail boutique specializing in curated gifts, custom tees, scented candles, dainty jewelry & keepsake hampers.
+          </p>
+          <p class="text-xs text-gold-300 mt-3">✨ Crafted with love, packed with care</p>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gold-300 font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-cream-200/80">
+            <li><a href="#collections" class="hover:text-gold-300 transition">Shop All Collections</a></li>
+            <li><a href="#hamper-studio" class="hover:text-gold-300 transition">Custom Hamper Builder</a></li>
+            <li><a href="#custom-prints" class="hover:text-gold-300 transition">Custom Tees & Mugs</a></li>
+            <li><a href="#order-guide" class="hover:text-gold-300 transition">How to Order</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gold-300 font-semibold mb-4">Connect & Order</h4>
+          <ul class="space-y-3 text-sm">
+            <li>
+              <a href="https://instagram.com/thegiftaffair366" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-cream-100 hover:text-gold-300 transition">
+                <span>📸 Instagram:</span>
+                <span class="underline decoration-gold-400/50">@thegiftaffair366</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:thegiftaffair366@gmail.com" class="inline-flex items-center gap-2 text-cream-100 hover:text-gold-300 transition">
+                <span>✉️ Email:</span>
+                <span class="underline decoration-gold-400/50">thegiftaffair366@gmail.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/50 gap-2">
+        <p>© 2026 The Gift Affair (@thegiftaffair366). All rights reserved.</p>
+        <p>DM / Email to order • Worldwide & Domestic Shipping</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Inquiry Bag Drawer -->
+  <div id="bag-overlay" onclick="toggleBag()" class="fixed inset-0 bg-navy-950/70 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside id="bag-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cream-50 text-navy-900 z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl border-l border-gold-400/40">
+    <!-- Drawer Header -->
+    <div class="bg-navy-900 text-cream-50 px-6 py-5 flex items-center justify-between border-b border-gold-400/30">
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-gold-300">Your Order Inquiry Bag</h3>
+        <p class="text-xs text-cream-200/70">Ready to send via DM or Email</p>
+      </div>
+      <button onclick="toggleBag()" class="w-9 h-9 rounded-full bg-navy-800 text-gold-300 hover:bg-navy-700 flex items-center justify-center">
+        ✕
+      </button>
+    </div>
+
+    <!-- Drawer Items -->
+    <div id="bag-items" class="flex-1 overflow-y-auto p-6 space-y-4">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Drawer Footer / Checkout Actions -->
+    <div class="p-6 bg-white border-t border-navy-900/10 space-y-3">
+      <div class="flex items-center justify-between text-base font-bold text-navy-900 pb-2">
+        <span>Estimated Total</span>
+        <span id="bag-total" class="font-display text-2xl">₹0</span>
+      </div>
+
+      <button onclick="orderViaInstagram()" class="w-full gold-foil-btn text-navy-950 font-bold py-3.5 rounded-full text-sm flex items-center justify-center gap-2 shadow-md">
+        <span>Copy Order & DM @thegiftaffair366</span>
+      </button>
+
+      <button onclick="orderViaEmail()" class="w-full bg-navy-900 hover:bg-navy-800 text-gold-200 font-semibold py-3 rounded-full text-sm flex items-center justify-center gap-2 transition">
+        <span>✉️ Send Order via Email</span>
+      </button>
+
+      <p id="copy-feedback" class="text-center text-xs text-emerald-700 font-medium hidden">
+        ✓ Order summary copied! Paste it directly in Instagram DM.
+      </p>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-navy-900 text-gold-200 border border-gold-400/50 px-5 py-3 rounded-full text-xs sm:text-sm font-medium shadow-xl z-50 opacity-0 pointer-events-none transition-opacity duration-300">
+    Added to your Order Bag ✨
+  </div>
+
+  <script>
+    // Product Catalog (Inspired by @thegiftaffair366 highlights & posts)
+    const products = [
+      {
+        id: 'sunflower-charm',
+        name: 'Crochet Sunflower & Floral Keychain',
+        category: 'jewelry',
+        tag: 'Bestseller',
+        price: 179,
+        desc: 'Handcrafted sunflower & pastel hibiscus bag charm with silver lobster clasp.',
+        img: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'dainty-pearl-necklace',
+        name: 'Dainty Gold & Pearl Chain Necklace',
+        category: 'jewelry',
+        tag: 'Trending',
+        price: 299,
+        desc: 'Tarnish-resistant delicate gold-plated chain studded with mini pearls.',
+        img: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'pastel-selfcare-hamper',
+        name: 'Pastel Self-Care & Scrunchie Hamper',
+        category: 'hampers',
+        tag: 'Curated Box',
+        price: 699,
+        desc: 'Includes satin scrunchies, mini mist, sheet mask, scented tealight & keepsake card.',
+        img: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'vanilla-amber-candle',
+        name: 'Hand-Poured Vanilla & Amber Soy Candle',
+        category: 'candles',
+        tag: 'Hand-Poured',
+        price: 349,
+        desc: 'Clean-burning natural soy wax in an apothecary amber jar with wooden wick.',
+        img: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'kundan-festive-set',
+        name: 'Royal Kundan & Pearl Choker Set',
+        category: 'jewelry',
+        tag: 'Festive Edit',
+        price: 549,
+        desc: 'Handcrafted traditional choker with matching drop earrings in velvet gift box.',
+        img: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'custom-graphic-tee',
+        name: 'Custom Aesthetic Cotton Tee',
+        category: 'tees',
+        tag: 'Custom Print',
+        price: 499,
+        desc: '100% combed cotton relaxed-fit tee printed with your custom text or artwork.',
+        img: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'rose-quartz-candle',
+        name: 'Rose & Peony Botanical Jar Candle',
+        category: 'candles',
+        tag: 'Gift Favorite',
+        price: 399,
+        desc: 'Topped with dried rose petals for a soothing floral aroma.',
+        img: 'https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        id: 'golden-hour-hamper',
+        name: 'The Golden Affair Deluxe Gift Box',
+        category: 'hampers',
+        tag: 'Signature',
+        price: 999,
+        desc: 'Scented jar candle, gold necklace, gourmet chocolates & personalized polaroids.',
+        img: 'https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80'
+      }
+    ];
+
+    // Hamper Builder Goodies
+    const hamperGoodies = [
+      { id: 'g1', name: 'Crochet Sunflower Keychain', price: 149, checked: true },
+      { id: 'g2', name: 'Mini Scented Soy Candle', price: 199, checked: true },
+      { id: 'g3', name: 'Satin Scrunchie Duo', price: 99, checked: false },
+      { id: 'g4', name: 'Dainty Gold Charm Bracelet', price: 229, checked: false },
+      { id: 'g5', name: 'Artisanal Dark Chocolate Bar', price: 149, checked: false },
+      { id: 'g6', name: 'Set of 6 Mini Polaroids', price: 119, checked: false },
+      { id: 'g7', name: 'Custom Printed Ceramic Mug', price: 249, checked: false },
+      { id: 'g8', name: 'Hydrating Lip Balm & Sheet Mask', price: 169, checked: false },
+    ];
+
+    let bag = [];
+
+    // Render Products
+    function renderProducts(category = 'all') {
+      const grid = document.getElementById('product-grid');
+      const filtered = category === 'all' ? products : products.filter(p => p.category === category);
+
+      grid.innerHTML = filtered.map(product => `
+        <div class="group bg-white rounded-2xl border border-navy-900/10 overflow-hidden shadow-card hover:shadow-xl transition flex flex-col">
+          <div class="relative aspect-[4/4] overflow-hidden bg-cream-100">
+            <img src="${product.img}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-navy-900/90 text-gold-300 text-[11px] uppercase tracking-wider font-semibold px-3 py-1 rounded-full">
+              ${product.tag}
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-xl font-bold text-navy-900 leading-snug">${product.name}</h3>
+              <p class="text-xs text-navy-800/70 mt-1.5 leading-relaxed">${product.desc}</p>
+            </div>
+            <div class="pt-4 mt-4 border-t border-navy-900/10 flex items-center justify-between">
+              <span class="text-lg font-bold text-navy-900">₹${product.price}</span>
+              <button onclick="addToBag('${product.name.replace(/'/g, "\'")}', ${product.price})"
+                      class="px-4 py-2 rounded-full bg-navy-900 hover:bg-navy-800 text-gold-200 text-xs font-semibold transition">
+                + Add to Bag
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCategory(cat) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.classList.add('bg-navy-900', 'text-gold-200', 'font-semibold');
+          btn.classList.remove('bg-cream-100', 'text-navy-900', 'font-medium');
+        } else {
+          btn.classList.remove('bg-navy-900', 'text-gold-200', 'font-semibold');
+          btn.classList.add('bg-cream-100', 'text-navy-900', 'font-medium');
+        }
+      });
+      renderProducts(cat);
+    }
+
+    // Render Hamper Builder Options
+    function renderHamperGoodies() {
+      const container = document.getElementById('hamper-goodies-list');
+      container.innerHTML = hamperGoodies.map((item, idx) => `
+        <label class="cursor-pointer flex items-center justify-between p-3.5 rounded-xl border border-gold-400/20 bg-navy-900/60 hover:border-gold-400/50 transition">
+          <div class="flex items-center gap-3">
+            <input type="checkbox" id="goodie-${idx}" ${item.checked ? 'checked' : ''} onchange="toggleGoodie(${idx})"
+                   class="w-4 h-4 accent-amber-500 rounded" />
+            <span class="text-sm text-cream-100">${item.name}</span>
+          </div>
+          <span class="text-xs font-semibold text-gold-300">+₹${item.price}</span>
+        </label>
+      `).join('');
+      updateHamper();
+    }
+
+    function toggleGoodie(idx) {
+      const selectedCount = hamperGoodies.filter(g => g.checked).length;
+      const checkbox = document.getElementById(`goodie-${idx}`);
+      if (checkbox.checked && selectedCount >= 5) {
+        checkbox.checked = false;
+        showToast('You can select up to 5 goodies per hamper box.');
+        return;
+      }
+      hamperGoodies[idx].checked = checkbox.checked;
+      updateHamper();
+    }
+
+    function updateHamper() {
+      const boxRadio = document.querySelector('input[name="hamperBox"]:checked');
+      const boxName = boxRadio.value;
+      const boxPrice = parseInt(boxRadio.dataset.price, 10);
+
+      const selected = hamperGoodies.filter(g => g.checked);
+      document.getElementById('goodie-counter').textContent = `${selected.length} / 5 selected`;
+
+      document.getElementById('summary-box-name').textContent = boxName;
+      document.getElementById('summary-box-price').textContent = `₹${boxPrice}`;
+
+      const listEl = document.getElementById('summary-items-list');
+      if (selected.length === 0) {
+        listEl.innerHTML = `<li class="text-xs text-navy-700/60 italic">No goodies selected yet</li>`;
+      } else {
+        listEl.innerHTML = selected.map(item => `
+          <li class="flex justify-between text-xs">
+            <span>• ${item.name}</span>
+            <span class="font-medium">₹${item.price}</span>
+          </li>
+        `).join('');
+      }
+
+      const note = document.getElementById('hamper-note').value.trim();
+      const notePreview = document.getElementById('summary-note-preview');
+      if (note) {
+        notePreview.textContent = `Card Note: "${note}"`;
+        notePreview.classList.remove('hidden');
+      } else {
+        notePreview.classList.add('hidden');
+      }
+
+      const total = boxPrice + selected.reduce((sum, item) => sum + item.price, 0);
+      document.getElementById('summary-total').textContent = `₹${total}`;
+    }
+
+    function addCustomHamperToBag() {
+      const boxRadio = document.querySelector('input[name="hamperBox"]:checked');
+      const boxName = boxRadio.value;
+      const boxPrice = parseInt(boxRadio.dataset.price, 10);
+      const selected = hamperGoodies.filter(g => g.checked);
+
+      if (selected.length === 0) {
+        showToast('Please select at least 1 goodie for your hamper!');
+        return;
+      }
+
+      const total = boxPrice + selected.reduce((sum, item) => sum + item.price, 0);
+      const note = document.getElementById('hamper-note').value.trim();
+      const details = `${boxName} with ${selected.map(s => s.name).join(', ')}${note ? ` | Note: "${note}"` : ''}`;
+
+      addToBag(`Custom Hamper (${details})`, total);
+    }
+
+    function addCustomPrintToBag() {
+      const select = document.getElementById('custom-print-type');
+      const idea = document.getElementById('custom-print-idea').value.trim();
+      const label = select.value;
+      const priceMatch = label.match(/₹(\d+)/);
+      const price = priceMatch ? parseInt(priceMatch[1], 10) : 299;
+      const title = label.replace(/\s*\(₹\d+\)/, '');
+
+      addToBag(`${title}${idea ? ` — Idea: "${idea}"` : ''}`, price);
+      document.getElementById('custom-print-idea').value = '';
+    }
+
+    // Bag Logic
+    function addToBag(name, price) {
+      const existing = bag.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        bag.push({ name, price, qty: 1 });
+      }
+      updateBagUI();
+      showToast('Added to your Order Bag ✨');
+    }
+
+    function changeQty(idx, delta) {
+      bag[idx].qty += delta;
+      if (bag[idx].qty <= 0) {
+        bag.splice(idx, 1);
+      }
+      updateBagUI();
+    }
+
+    function updateBagUI() {
+      const count = bag.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('bag-count').textContent = count;
+
+      const itemsContainer = document.getElementById('bag-items');
+      if (bag.length === 0) {
+        itemsContainer.innerHTML = `
+          <div class="text-center py-16 space-y-3">
+            <div class="text-4xl">🛍️</div>
+            <p class="font-display text-2xl font-semibold text-navy-900">Your bag is empty</p>
+            <p class="text-xs text-navy-700/70 max-w-xs mx-auto">Add curated gifts, candles, jewelry, or build a custom hamper to start your order inquiry.</p>
+          </div>
+        `;
+        document.getElementById('bag-total').textContent = '₹0';
+        return;
+      }
+
+      itemsContainer.innerHTML = bag.map((item, idx) => `
+        <div class="bg-white p-4 rounded-2xl border border-navy-900/10 flex items-start justify-between gap-3 shadow-xs">
+          <div class="flex-1">
+            <p class="text-sm font-semibold text-navy-900 leading-snug">${item.name}</p>
+            <p class="text-xs text-gold-600 font-semibold mt-1">₹${item.price} each</p>
+          </div>
+          <div class="flex items-center gap-2 bg-cream-100 rounded-full px-2.5 py-1 border border-navy-900/10">
+            <button onclick="changeQty(${idx}, -1)" class="text-xs font-bold text-navy-900 px-1">−</button>
+            <span class="text-xs font-semibold">${item.qty}</span>
+            <button onclick="changeQty(${idx}, 1)" class="text-xs font-bold text-navy-900 px-1">+</button>
+          </div>
+        </div>
+      `).join('');
+
+      const total = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('bag-total').textContent = `₹${total}`;
+    }
+
+    function toggleBag() {
+      const drawer = document.getElementById('bag-drawer');
+      const overlay = document.getElementById('bag-overlay');
+      const isClosed = drawer.classList.contains('translate-x-full');
+
+      if (isClosed) {
+        drawer.classList.remove('translate-x-full');
+        overlay.classList.remove('hidden');
+      } else {
+        drawer.classList.add('translate-x-full');
+        overlay.classList.add('hidden');
+      }
+    }
+
+    function buildOrderSummaryText() {
+      if (bag.length === 0) return "Hi The Gift Affair! I'd love to place a custom gift order.";
+      const lines = bag.map((item, i) => `${i + 1}. ${item.name} (x${item.qty}) - ₹${item.price * item.qty}`);
+      const total = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      return `Hi The Gift Affair! ✨ I'd like to order:
+
+${lines.join('
+')}
+
+Estimated Total: ₹${total}
+
+Please share payment & delivery details!`;
+    }
+
+    function orderViaInstagram() {
+      const text = buildOrderSummaryText();
+      navigator.clipboard?.writeText(text);
+      const feedback = document.getElementById('copy-feedback');
+      feedback.classList.remove('hidden');
+      setTimeout(() => feedback.classList.add('hidden'), 4500);
+      window.open('https://instagram.com/thegiftaffair366', '_blank', 'noopener');
+    }
+
+    function orderViaEmail() {
+      const subject = encodeURIComponent('New Gift Order Inquiry — The Gift Affair');
+      const body = encodeURIComponent(buildOrderSummaryText());
+      window.location.href = `mailto:thegiftaffair366@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2500);
+    }
+
+    // Initialize
+    renderProducts('all');
+    renderHamperGoodies();
+    updateBagUI();
+  </script>
+</body>
+</html>
